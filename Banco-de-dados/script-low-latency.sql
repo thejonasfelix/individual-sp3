@@ -412,7 +412,7 @@ INSERT INTO limite (fk_servidor, fk_componente, fk_metrica, fk_alerta, valor) VA
 (1, 5, 11, 2, 10),
 (1, 5, 11, 3, 50);
 
---Dash jonas
+-- Dash jonas
 INSERT INTO servidor (id_servidor, hostname, mac_adress, fk_sistema_operacional, fk_empresa, fk_status) 
 VALUES (3, 'GW-ROTEAMENTO-FIX-03', '00:1B:44:11:3A:B7', 1, 1, 1)
 ON DUPLICATE KEY UPDATE hostname = VALUES(hostname);
