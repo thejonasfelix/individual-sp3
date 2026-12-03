@@ -1,0 +1,5 @@
+# Conteúdo do .gitignore
+.env
+__pycache__/
+*.pdf
+relatorios/
