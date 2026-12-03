@@ -11,7 +11,7 @@ public class ConexaoBanco {
     public ConexaoBanco() {
         BasicDataSource basicDataSource = new BasicDataSource();
         basicDataSource.setUrl("jdbc:mysql://44.206.205.13:3306/lowLatency?ServerTimezone=UTC");
-        basicDataSource.setUsername("client_java");
+        basicDataSource.setUsername("client_java_j");
         basicDataSource.setPassword("Sptech#2026");
 
         this.basicDataSource = basicDataSource;
